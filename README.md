@@ -4,11 +4,7 @@ Portable runtime for the opinionated `island-of/SEDLEC-00Q` source and the Qaden
 
 ## Current v1 handoff
 
-Download the runtime bundle from this repository:
-
-- `dist/tdotdh-field-guide-runtime-2026-08-08.zip`
-
-It is a static web app. Unpack it and serve the directory with:
+Download `tdotdh-field-guide-runtime-2026-08-08.zip` from this repository. Unpack it and serve the directory with:
 
 ```text
 python -m http.server 5174 --bind 0.0.0.0
